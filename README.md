@@ -20,19 +20,18 @@ Build standalone container using dart and flutter displaying a list of contextua
 * **flutter\_svg** (SVG rendering)
 * **url\_launcher** (link handling)
 
-##  Project Structure
+## 📂 Project Structure
 
 ```
 lib/
- ┣ constants/        # API endpoints, constants
- ┣ controllers/      # GetX controllers
- ┣ models/           # Data models
- ┣ services/         # API services
- ┣ views/            # UI screens & widgets
- ┗ main.dart         # App entry point
+├── constants/     # App constants (API endpoints, themes, strings, etc.)
+├── controllers/   # GetX controllers for state management
+├── models/        # Data models for parsing API responses
+├── network/       # API services & network layer
+├── ui/            # Screens, widgets, and UI components
+├── utils/         # Helper functions & utilities
+└── main.dart      # Application entry point
 ```
-
----
 
 ##  Getting Started
 
@@ -63,7 +62,10 @@ lib/
    flutter run
    ```
 
-## Videos: 
+###Video
+
+https://github.com/user-attachments/assets/47205f04-3ea7-44af-98fa-ba57115d1198
+
 
 
 
